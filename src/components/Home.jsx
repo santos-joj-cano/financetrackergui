@@ -55,7 +55,7 @@ public class FinanceController {
                                     >
                                         Sign up now
                                     </a>
-                                    <a href="/" className="inline-flex items-center text-sm/7 font-semibold text-white hover:text-white/90">
+                                    <a href="https://github.com/santos-joj-cano/financetrackergui.git" className="inline-flex items-center text-sm/7 font-semibold text-white hover:text-white/90">
                                         View on GitHub{' '}
                                         <span aria-hidden="true">
                                             <Github className='ml-2' />
